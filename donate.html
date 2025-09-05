@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Better Way Passage</title>
+    <meta name="description" content="Support our mission to empower healthcare professionals. Make a secure donation to Better Way Passage.">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2 class="logo-text">Better Way Passage</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="initiatives.html" class="nav-link">Initiatives</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="donate.html" class="nav-link donate-btn active">Donate</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+     Page Header 
+    <section class="page-header">
+        <div class="container">
+            <h1>Support Our Mission</h1>
+            <p>Your donation helps us empower healthcare professionals and improve patient outcomes</p>
+        </div>
+    </section>
+
+     Donation Impact 
+    <section class="donation-impact">
+        <div class="container">
+            <h2 class="section-title">Your Impact</h2>
+            <div class="impact-cards">
+                <div class="impact-card">
+                    <div class="impact-amount">$25</div>
+                    <div class="impact-description">
+                        <h4>Provides Training Materials</h4>
+                        <p>Supplies educational resources for one healthcare professional's continuing education program.</p>
+                    </div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-amount">$100</div>
+                    <div class="impact-description">
+                        <h4>Funds Research Study</h4>
+                        <p>Supports data collection and analysis for healthcare quality improvement research.</p>
+                    </div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-amount">$250</div>
+                    <div class="impact-description">
+                        <h4>Sponsors Mentorship Program</h4>
+                        <p>Connects five emerging healthcare professionals with experienced mentors for one month.</p>
+                    </div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-amount">$500</div>
+                    <div class="impact-description">
+                        <h4>Develops Technology Tool</h4>
+                        <p>Funds development of digital healthcare solutions that benefit entire communities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Donation Form 
+    <section class="donation-form-section">
+        <div class="container">
+            <div class="donation-container">
+                <div class="donation-form-wrapper">
+                    <h2>Make a Donation</h2>
+                    <form class="donation-form" id="donation-form">
+                         Donation Type 
+                        <div class="form-group">
+                            <label class="form-label">Donation Type</label>
+                            <div class="donation-type-buttons">
+                                <button type="button" class="donation-type-btn active" data-type="one-time">One-Time</button>
+                                <button type="button" class="donation-type-btn" data-type="monthly">Monthly</button>
+                            </div>
+                        </div>
+
+                         Amount Selection 
+                        <div class="form-group">
+                            <label class="form-label">Select Amount</label>
+                            <div class="amount-buttons">
+                                <button type="button" class="amount-btn" data-amount="25">$25</button>
+                                <button type="button" class="amount-btn" data-amount="50">$50</button>
+                                <button type="button" class="amount-btn" data-amount="100">$100</button>
+                                <button type="button" class="amount-btn" data-amount="250">$250</button>
+                                <button type="button" class="amount-btn" data-amount="500">$500</button>
+                                <button type="button" class="amount-btn" data-amount="custom">Other</button>
+                            </div>
+                            <div class="custom-amount-wrapper" id="custom-amount-wrapper" style="display: none;">
+                                <input type="number" id="custom-amount" placeholder="Enter amount" min="1" step="0.01">
+                            </div>
+                        </div>
+
+                         Personal Information 
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="first-name" class="form-label">First Name *</label>
+                                <input type="text" id="first-name" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="last-name" class="form-label">Last Name *</label>
+                                <input type="text" id="last-name" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                         Payment Information 
+                        <div class="payment-section">
+                            <h3>Payment Information</h3>
+                            <div class="form-group">
+                                <label for="card-number" class="form-label">Card Number *</label>
+                                <input type="text" id="card-number" name="cardNumber" placeholder="1234 5678 9012 3456" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiry" class="form-label">Expiry Date *</label>
+                                    <input type="text" id="expiry" name="expiry" placeholder="MM/YY" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv" class="form-label">CVV *</label>
+                                    <input type="text" id="cvv" name="cvv" placeholder="123" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="billing-address" class="form-label">Billing Address *</label>
+                                <input type="text" id="billing-address" name="billingAddress" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city" class="form-label">City *</label>
+                                    <input type="text" id="city" name="city" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="state" class="form-label">State *</label>
+                                    <input type="text" id="state" name="state" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="zip" class="form-label">ZIP Code *</label>
+                                    <input type="text" id="zip" name="zip" required>
+                                </div>
+                            </div>
+                        </div>
+
+                         Additional Options 
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="anonymous" name="anonymous">
+                                <label for="anonymous">Make this donation anonymous</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="newsletter" name="newsletter" checked>
+                                <label for="newsletter">Subscribe to our newsletter for updates</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dedication" class="form-label">Dedication (Optional)</label>
+                            <textarea id="dedication" name="dedication" placeholder="In honor of / In memory of..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <i class="fas fa-heart"></i>
+                            Complete Donation
+                        </button>
+
+                        <div class="security-note">
+                            <i class="fas fa-lock"></i>
+                            <span>Your donation is secure and encrypted. We never store your payment information.</span>
+                        </div>
+                    </form>
+                </div>
+
+                 Premium Access Info 
+                <div class="premium-info">
+                    <h3>Premium Access Benefits</h3>
+                    <p>Donors who contribute $100 or more annually receive premium access to:</p>
+                    <ul class="premium-benefits">
+                        <li><i class="fas fa-check"></i> Advanced Analytics Dashboard</li>
+                        <li><i class="fas fa-check"></i> Exclusive Training Video Library</li>
+                        <li><i class="fas fa-check"></i> Priority Support and Consultation</li>
+                        <li><i class="fas fa-check"></i> Early Access to New Tools</li>
+                        <li><i class="fas fa-check"></i> Quarterly Impact Reports</li>
+                        <li><i class="fas fa-check"></i> Invitation to Donor Events</li>
+                    </ul>
+                    <div class="premium-note">
+                        <p><strong>Note:</strong> Premium access credentials will be sent to your email within 24 hours of donation confirmation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Other Ways to Give 
+    <section class="other-ways">
+        <div class="container">
+            <h2 class="section-title">Other Ways to Support Us</h2>
+            <div class="ways-grid">
+                <div class="way-card">
+                    <div class="way-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h4>Corporate Sponsorship</h4>
+                    <p>Partner with us to sponsor specific programs or initiatives that align with your company's values.</p>
+                    <a href="contact.html" class="btn btn-outline">Learn More</a>
+                </div>
+                <div class="way-card">
+                    <div class="way-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h4>Planned Giving</h4>
+                    <p>Include Better Way Passage in your estate planning to create a lasting impact on healthcare.</p>
+                    <a href="contact.html" class="btn btn-outline">Learn More</a>
+                </div>
+                <div class="way-card">
+                    <div class="way-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h4>Volunteer</h4>
+                    <p>Donate your time and expertise to help us expand our reach and impact in healthcare communities.</p>
+                    <a href="contact.html" class="btn btn-outline">Get Involved</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Better Way Passage</h3>
+                    <p>Empowering healthcare professionals through research, resources, and technology.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="initiatives.html">Initiatives</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="#survey">Take Survey</a></li>
+                        <li><a href="contact.html">Partnership</a></li>
+                        <li><a href="contact.html">Volunteer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@bwpinc.org</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Healthcare District, Medical Center</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Better Way Passage. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

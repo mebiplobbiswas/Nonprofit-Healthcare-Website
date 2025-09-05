@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Better Way Passage</title>
+    <meta name="description" content="Get in touch with Better Way Passage for inquiries, partnerships, or to learn more about our programs.">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2 class="logo-text">Better Way Passage</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="initiatives.html" class="nav-link">Initiatives</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="donate.html" class="nav-link donate-btn">Donate</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+     Page Header 
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch for inquiries, partnerships, or to learn more about our programs</p>
+        </div>
+    </section>
+
+     Contact Section 
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-container">
+                 Contact Form 
+                <div class="contact-form-wrapper">
+                    <h2>Send Us a Message</h2>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-first-name" class="form-label">First Name *</label>
+                                <input type="text" id="contact-first-name" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-last-name" class="form-label">Last Name *</label>
+                                <input type="text" id="contact-last-name" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email" class="form-label">Email Address *</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="contact-phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="organization" class="form-label">Organization</label>
+                            <input type="text" id="organization" name="organization" placeholder="Your healthcare organization or practice">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="inquiry-type" class="form-label">Inquiry Type *</label>
+                            <select id="inquiry-type" name="inquiryType" required>
+                                <option value="">Select an option</option>
+                                <option value="general">General Information</option>
+                                <option value="partnership">Partnership Opportunities</option>
+                                <option value="programs">Program Enrollment</option>
+                                <option value="volunteer">Volunteer Opportunities</option>
+                                <option value="media">Media Inquiries</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject *</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Please provide details about your inquiry..." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="contact-newsletter" name="newsletter">
+                                <label for="contact-newsletter">Subscribe to our newsletter for updates</label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                 Contact Information 
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@bwpinc.org</p>
+                                <p>partnerships@bwpinc.org</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <p>Main: (555) 123-4567</p>
+                                <p>Support: (555) 123-4568</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Address</h4>
+                                <p>Better Way Passage<br>
+                                Healthcare Innovation Center<br>
+                                123 Medical District Drive<br>
+                                Suite 400<br>
+                                Healthcare City, HC 12345</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Office Hours</h4>
+                                <p>Monday - Friday: 8:00 AM - 6:00 PM EST</p>
+                                <p>Saturday: 9:00 AM - 2:00 PM EST</p>
+                                <p>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-contact">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-facebook"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Survey Integration 
+    <section class="survey-integration">
+        <div class="container">
+            <div class="survey-content">
+                <h2>Healthcare Professional Survey</h2>
+                <p>Help us improve healthcare delivery by sharing your professional experience and insights. Your feedback drives meaningful change in the industry.</p>
+                <div class="survey-benefits">
+                    <div class="benefit-item">
+                        <i class="fas fa-chart-bar"></i>
+                        <span>Contribute to healthcare research</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-users"></i>
+                        <span>Join a community of professionals</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-gift"></i>
+                        <span>Receive exclusive insights report</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary" id="survey-launch-btn">
+                    <i class="fas fa-clipboard-list"></i>
+                    Take Survey (5 minutes)
+                </button>
+            </div>
+        </div>
+    </section>
+
+     Partnership Opportunities 
+    <section class="partnership-section">
+        <div class="container">
+            <h2 class="section-title">Partnership Opportunities</h2>
+            <div class="partnership-grid">
+                <div class="partnership-card">
+                    <div class="partnership-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h4>Healthcare Organizations</h4>
+                    <p>Partner with us to implement our programs and technology solutions in your organization.</p>
+                    <ul class="partnership-benefits">
+                        <li>Staff training and development</li>
+                        <li>Technology integration support</li>
+                        <li>Research collaboration opportunities</li>
+                    </ul>
+                </div>
+                <div class="partnership-card">
+                    <div class="partnership-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4>Educational Institutions</h4>
+                    <p>Collaborate on research projects and educational program development.</p>
+                    <ul class="partnership-benefits">
+                        <li>Joint research initiatives</li>
+                        <li>Student internship programs</li>
+                        <li>Curriculum development support</li>
+                    </ul>
+                </div>
+                <div class="partnership-card">
+                    <div class="partnership-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h4>Technology Companies</h4>
+                    <p>Work together to develop innovative healthcare technology solutions.</p>
+                    <ul class="partnership-benefits">
+                        <li>Co-development opportunities</li>
+                        <li>Market research and validation</li>
+                        <li>Implementation partnerships</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     FAQ Section 
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How can I get involved with Better Way Passage?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>There are many ways to get involved! You can participate in our programs, volunteer your expertise, donate to support our mission, or partner with us on initiatives. Contact us to discuss the best fit for your interests and skills.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>What types of partnerships do you offer?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer partnerships with healthcare organizations, educational institutions, technology companies, and other nonprofits. Partnerships can include program implementation, research collaboration, technology development, and funding support.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How long does it take to hear back from you?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We typically respond to inquiries within 1-2 business days. For urgent matters, please call our main phone number. Partnership and program inquiries may take slightly longer as we review them thoroughly.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you offer technical support for your tools?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide comprehensive technical support for all our technology solutions. Premium donors receive priority support, while all users have access to our knowledge base and community forums.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Better Way Passage</h3>
+                    <p>Empowering healthcare professionals through research, resources, and technology.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="initiatives.html">Initiatives</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="#survey">Take Survey</a></li>
+                        <li><a href="contact.html">Partnership</a></li>
+                        <li><a href="contact.html">Volunteer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@bwpinc.org</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Healthcare District, Medical Center</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Better Way Passage. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
